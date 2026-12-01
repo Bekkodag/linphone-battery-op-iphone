@@ -72,6 +72,8 @@ For a private FreePBX reached over WireGuard, see
 the iOS app or removing the App Store build. The SIP server must arrange a VoIP
 push to wake iOS before the app can reconnect to the PBX.
 
+For a first build of this fork, follow the [Xcode walkthrough](docs/xcode-first-build.md).
+
 ![Image1](ReadmeImages/ReadmeImage1.png)
 
 # Using a remote Linphone SDK (Optional)

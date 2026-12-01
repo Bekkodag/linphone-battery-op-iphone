@@ -56,11 +56,12 @@ forkning Bundle ID’si bilan ishlaydigan push xizmati kerak.
 
 ## Xcode va APNs
 
-Loyiha hozir Linphone’ning `org.linphone.phone` Bundle ID’si, Apple Team ID’si,
-App Group’lari va Firebase sozlamalarini o‘z ichiga oladi. Ularni o‘zgartirmay
-o‘z nomingizdan PushKit bilan ishlaydigan ilova yaratib bo‘lmaydi. O‘z build’ingiz
-uchun alohida Bundle ID, signing, App Groups va APNs yuborish huquqi kerak;
-serverdagi APNs kaliti ham aynan shu ilovaga mos bo‘lishi kerak. Debug build
+Fork uchun Bundle ID `com.bekkodag.linphonebattery`ga o‘zgartirilgan va
+Linphone’ning Team ID’si olib tashlangan. Apple signing Team’ini Xcode’da
+o‘zingiz tanlaysiz. Linphone’ning Firebase Crashlytics integratsiyasi bu
+forkda o‘chirilgan. PushKit bilan ishlaydigan iPhone build’i uchun mos
+signing, App Groups va APNs yuborish huquqi kerak; serverdagi APNs kaliti
+ham aynan shu ilovaga mos bo‘lishi kerak. Debug build
 `apns.dev`, Release build `apns` providerini ishlatadi. Xcode’da sinov uchun
 haqiqiy iPhone kerak; simulator ekran qulflanganda haqiqiy APNs/PBX jarayonini
 isbotlamaydi. APNs kalitlari va SIP/VPN parollarini repoga qo‘shmang.

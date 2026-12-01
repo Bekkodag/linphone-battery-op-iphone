@@ -1,2 +1,2 @@
-APP_GROUP_NAME = group.org.linphone.phone.msgNotification
-SHARE_APP_GROUP_NAME = group.org.linphone.phone.linphoneExtension
+APP_GROUP_NAME = group.com.bekkodag.linphonebattery.msgNotification
+SHARE_APP_GROUP_NAME = group.com.bekkodag.linphonebattery.linphoneExtension
