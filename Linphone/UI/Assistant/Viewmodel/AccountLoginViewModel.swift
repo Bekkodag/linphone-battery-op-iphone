@@ -144,10 +144,12 @@ class AccountLoginViewModel: ObservableObject {
 				// And we ensure the account will start the registration process
 				accountParams.registerEnabled = true
 				
-				if accountParams.pushNotificationAllowed {
-					accountParams.pushNotificationAllowed = true
-					accountParams.remotePushNotificationAllowed = true
-				}
+				// Include the device's push information in the first REGISTER for
+				// third-party SIP accounts as well. A push-capable SIP gateway needs
+				// these Contact parameters to wake the app for incoming calls.
+				// The account setting can still be turned off later by the user.
+				accountParams.pushNotificationAllowed = true
+				accountParams.remotePushNotificationAllowed = true
 #if DEBUG
 				let pushEnvironment = ".dev"
 #else

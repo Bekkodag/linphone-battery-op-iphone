@@ -64,8 +64,13 @@ However, if you wish to use a locally built SDK, please refer to the section “
 
 ## Building the app
 
-Open `linphone.xcodeproj` with Xcode to build and run the app.  
+Open `LinphoneApp.xcodeproj` with Xcode to build and run the app.
 The remote SPM is already configured in the app.
+
+For a private FreePBX reached over WireGuard, see
+[Locked-screen incoming calls](docs/freepbx-wireguard-ios.md) before changing
+the iOS app or removing the App Store build. The SIP server must arrange a VoIP
+push to wake iOS before the app can reconnect to the PBX.
 
 ![Image1](ReadmeImages/ReadmeImage1.png)
 

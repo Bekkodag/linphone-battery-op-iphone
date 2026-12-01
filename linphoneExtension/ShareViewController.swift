@@ -136,8 +136,10 @@ class ShareViewController: SLComposeServiceViewController {
 	}
 	
     func copyFileToSharedContainer(from url: URL) -> URL? {
+        guard let groupName = Bundle.main.object(forInfoDictionaryKey: "SHARE_APP_GROUP_NAME") as? String,
+              !groupName.isEmpty else { return nil }
         guard let sharedContainerURL = FileManager.default.containerURL(
-            forSecurityApplicationGroupIdentifier: "group.org.linphone.phone.linphoneExtension"
+            forSecurityApplicationGroupIdentifier: groupName
         ) else { return nil }
 		
         let destinationURL = sharedContainerURL.appendingPathComponent(url.lastPathComponent)
